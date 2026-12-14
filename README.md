@@ -31,7 +31,7 @@ Developed a full-stack serverless Contact Book application using AWS services. T
 ## Project Structure
 
 ```text
-contact-book/
+serverless-contact-book/
 ├── backend/
 │   ├── createContact.js
 │   ├── getContacts.js
@@ -40,7 +40,7 @@ contact-book/
 │   ├── dynamoClient.js
 │   ├── server.js
 │   ├── package.json
-│   └── Lambda ZIP packages
+│   └── package-lock.json
 │
 ├── frontend/
 │   ├── index.html
@@ -67,10 +67,10 @@ contact-book/
 
 Successfully tested the following operations:
 
-- Create: Added new contacts.
-- Read: Retrieved and displayed contacts.
-- Update: Modified existing contact details.
-- Delete: Removed contacts.
+- **Create:** Added new contacts.
+- **Read:** Retrieved and displayed contacts.
+- **Update:** Modified existing contact details.
+- **Delete:** Removed contacts.
 
 Verified the application through the CloudFront-hosted frontend and API Gateway requests.
 
