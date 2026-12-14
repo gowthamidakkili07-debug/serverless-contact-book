@@ -74,9 +74,11 @@ Successfully tested the following operations:
 
 Verified the application through the CloudFront-hosted frontend and API Gateway requests.
 
-## AWS Resource Cleanup
+## Project Documentation
 
-After completing the implementation and testing, the AWS resources used for this project were deleted to avoid ongoing charges.
+For detailed implementation steps, AWS configuration, screenshots, and CRUD testing evidence, refer to the project documentation:
+
+[View Project 5 Documentation (PDF)](https://github.com/gowthamidakkili07-debug/serverless-contact-book/blob/main/Project%20Documentation-CloudFront%2BS3(Frontend)%2BAPI%2BLambda(Backend)%2BDynamo.pdf)
 
 ## Learning Outcomes
 
