@@ -1,0 +1,14 @@
+node_modules/
+backend/node_modules/
+.env
+# Environment and secret files
+.env.*
+!.env.example
+*.pem
+*.key
+
+# AWS and deployment files
+.aws/
+*.tfstate
+*.tfstate.*
+backend/*.zip
